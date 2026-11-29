@@ -1,0 +1,7 @@
+maintainer (1.0.0-1) UNRELEASED; urgency=medium
+
+  * Initial release.
+  * Native iced monitor and maintenance application for Ubuntu-based Linux.
+  * Fixed privileged operations through a Polkit-protected D-Bus helper.
+
+ -- Alex Berin <164510429+alxxrzfyr@users.noreply.github.com>  Mon, 30 Nov 2026 00:00:00 +0000

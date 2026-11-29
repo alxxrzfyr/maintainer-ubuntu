@@ -1,0 +1,61 @@
+Source: maintainer
+Section: admin
+Priority: optional
+Maintainer: Alex Berin <164510429+alxxrzfyr@users.noreply.github.com>
+Build-Depends:
+ debhelper-compat (= 13),
+ cargo (>= 1.89),
+ rustc (>= 1.89),
+ libpolkit-gobject-1-dev,
+ libxkbcommon-dev,
+ libfontconfig1-dev,
+ libwayland-dev,
+ libxcb-shape0-dev,
+ libxcb-xfixes0-dev,
+ pkg-config,
+ python3,
+ python3-apt,
+ xvfb,
+ xauth,
+ dbus-x11
+Standards-Version: 4.6.2
+Homepage: https://github.com/alxxrzfyr/maintainer-ubuntu
+Vcs-Git: https://github.com/alxxrzfyr/maintainer-ubuntu.git
+Vcs-Browser: https://github.com/alxxrzfyr/maintainer-ubuntu
+Rules-Requires-Root: no
+
+Package: maintainer
+Architecture: any
+# Depends lists what the binaries link against plus the services required to
+# start and authorize privileged work. Optional integrations are Recommends or
+# Suggests: each capability reports itself as unavailable with a reason when the
+# backing service is absent, so a missing one degrades a single feature rather
+# than breaking the application.
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+ python3,
+ python3-apt,
+ libxkbcommon0,
+ libxkbcommon-x11-0,
+ libfontconfig1,
+ polkitd | policykit-1,
+ systemd
+Recommends:
+ packagekit,
+ udisks2
+Suggests:
+ flatpak,
+ fwupd
+Description: System monitor and maintenance tool for Ubuntu-based Linux
+ Maintainer is a modern, lightweight native desktop application for
+ monitoring, maintaining, diagnosing, and understanding Ubuntu-based
+ Linux computers.
+ .
+ It provides one calm place to understand CPU, memory, storage,
+ temperature, network, and process activity; find large and duplicate
+ files; review and perform safe cleanup; inspect available system
+ updates; diagnose failed services; inspect SMART storage health;
+ and generate privacy-conscious local system reports.
+ .
+ The GUI always runs unprivileged. No permanent daemon. No telemetry.
