@@ -4,8 +4,8 @@ contact_links:
     url: https://github.com/alxxrzfyr/maintainer-ubuntu/security/policy
     about: Report security vulnerabilities privately. Do not open a public issue.
   - name: Documentation
-    url: https://github.com/alxxrzfyr/maintainer-ubuntu/blob/main/docs/README.md
+    url: https://github.com/alxxrzfyr/maintainer-ubuntu/blob/dev/docs/README.md
     about: Consult the documentation before opening an issue.
   - name: Contributor instructions
-    url: https://github.com/alxxrzfyr/maintainer-ubuntu/blob/main/AGENTS.md
+    url: https://github.com/alxxrzfyr/maintainer-ubuntu/blob/dev/AGENTS.md
     about: Read the contributor rules before proposing a code change.

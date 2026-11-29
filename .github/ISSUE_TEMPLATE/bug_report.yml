@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Use this form to report a reproducible defect. Do not report security
-        vulnerabilities here. Follow [SECURITY.md](https://github.com/alxxrzfyr/maintainer-ubuntu/blob/main/SECURITY.md)
+        vulnerabilities here. Follow [SECURITY.md](https://github.com/alxxrzfyr/maintainer-ubuntu/blob/dev/SECURITY.md)
         for private reporting. Redact usernames, hostnames, addresses, serials,
         and sensitive paths before submitting logs or screenshots.
   - type: textarea
