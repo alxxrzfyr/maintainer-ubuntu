@@ -1,0 +1,36 @@
+# Rust build output
+/target/
+**/target/
+
+# Packaging output
+*.deb
+/maintainer_*/
+SHA256SUMS
+
+# Compiled GSettings schemas
+*.gschemas.compiled
+gschemas.compiled
+
+# Editor and tooling state
+.vscode/
+.idea/
+*.swp
+
+# OS noise
+.DS_Store
+/scripts/__pycache__/
+/tests/performance/__pycache__/
+/tests/release/__pycache__/
+/tests/package_transaction/__pycache__/
+
+# Local credentials and validation state
+.env
+.env.*
+!.env.example
+!.env.sample
+/SHA256SUMS-*
+/SOURCE-*.json
+
+# Private raw logs; only the storage guide is public
+/logs/*
+!/logs/README.md
