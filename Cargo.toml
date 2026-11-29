@@ -1,0 +1,26 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/maintainer-core",
+]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.89"
+license = "MIT"
+
+[workspace.dependencies]
+blake3 = "=1.8.8"
+iced = { version = "=0.13.1", default-features = false, features = ["wgpu", "tiny-skia", "canvas", "tokio", "svg", "auto-detect-theme"] }
+libc = "=0.2.191"
+serde = { version = "=1.0.229", features = ["derive"] }
+thiserror = "=2.0.21"
+tokio = { version = "=1.54.1", features = ["rt-multi-thread", "time", "sync", "macros"] }
+zbus = "=4.4.0"
+
+[profile.release]
+opt-level = "z"
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+panic = "abort"

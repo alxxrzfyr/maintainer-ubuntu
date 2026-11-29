@@ -1,0 +1,18 @@
+[package]
+name = "maintainer-core"
+version = "1.0.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+blake3.workspace = true
+libc.workspace = true
+rusqlite = { version = "=0.41.1", features = ["backup", "bundled"] }
+serde = { workspace = true }
+thiserror = { workspace = true }
+uuid = { version = "=1.29.3", features = ["v4"] }
+zbus = { workspace = true }
+
+[dev-dependencies]
+tempfile = "=3.27.0"
