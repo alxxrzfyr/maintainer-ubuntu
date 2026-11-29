@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.maintainerapp.Maintainer</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Maintainer</name>
+  <summary>Monitor, maintain, diagnose, and understand your Linux system</summary>
+
+  <description>
+    <p>
+      Maintainer is a modern, lightweight native desktop application for
+      monitoring, maintaining, diagnosing, and understanding Ubuntu-based
+      Linux computers.
+    </p>
+    <p>It provides one calm place to:</p>
+    <ul>
+      <li>Understand CPU, memory, storage, temperature, network, and process activity</li>
+      <li>Find large and duplicate files</li>
+      <li>Review and perform safe cleanup</li>
+      <li>Inspect available system, Flatpak, and firmware updates where supported</li>
+      <li>Diagnose failed services and recurring journal events</li>
+      <li>Inspect SMART storage health where supported</li>
+      <li>Generate a useful, privacy-conscious local system report</li>
+    </ul>
+    <p>
+      Maintainer does not promise fake optimization, automatic duplicate
+      deletion, cloud monitoring, or arbitrary system tweaking. The GUI
+      always runs unprivileged. No permanent daemon. No telemetry.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">io.github.maintainerapp.Maintainer.desktop</launchable>
+
+  <url type="homepage">https://github.com/alxxrzfyr/maintainer-ubuntu</url>
+  <url type="bugtracker">https://github.com/alxxrzfyr/maintainer-ubuntu/issues</url>
+
+  <provides>
+    <binary>maintainer</binary>
+  </provides>
+
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+
+  <categories>
+    <category>System</category>
+    <category>Monitor</category>
+  </categories>
+
+  <content_rating type="oars-1.1" />
+
+  <releases>
+    <release version="1.0.0" date="2026-11-30" type="development">
+      <description><p>First release: live system monitoring, storage and duplicate review, reviewed APT updates, and health diagnostics.</p></description>
+    </release>
+  </releases>
+
+
+</component>
