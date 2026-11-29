@@ -26,4 +26,9 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Contributor guide, code of conduct, security policy, issue forms and a pull
   request template.
 
+### Fixed
+
+- Declare the XKB common X11 runtime library in the Debian package so X11
+  desktop sessions can start the installed application.
+
 [1.0.0]: https://github.com/alxxrzfyr/maintainer-ubuntu/releases/tag/v1.0.0

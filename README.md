@@ -17,7 +17,6 @@ space, review APT updates, and investigate system health.
 [![Pop!_OS](https://img.shields.io/badge/Pop!__OS-48B9C7?style=flat&logo=popos&logoColor=white)](#quick-start)
 [![elementary OS](https://img.shields.io/badge/elementary_OS-64BAFF?style=flat&logo=elementary&logoColor=white)](#quick-start)
 [![Zorin OS](https://img.shields.io/badge/Zorin_OS-15A6F0?style=flat&logo=zorin&logoColor=white)](#quick-start)
-[![CI](https://github.com/alxxrzfyr/maintainer-ubuntu/actions/workflows/ci.yml/badge.svg)](https://github.com/alxxrzfyr/maintainer-ubuntu/actions/workflows/ci.yml)
 [![Rust 1.89](https://img.shields.io/badge/Rust-1.89-000000?style=flat&logo=rust&logoColor=white)](#development)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat)](LICENSE)
 

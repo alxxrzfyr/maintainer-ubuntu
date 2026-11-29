@@ -17,11 +17,12 @@ submitting a report.
 
 Reports must be submitted through GitHub's private vulnerability reporting:
 open the repository's **Security** tab and select **Report a vulnerability**.
-This setting must be enabled before the repository is made public.
+Private vulnerability reporting is enabled for this repository and must remain
+enabled while accepting external security reports.
 
 Security vulnerabilities must not be submitted through public issues or
 discussions. If private vulnerability reporting is unavailable, the repository
-maintainer must enable it before accepting external vulnerability reports.
+maintainer must restore a private reporting channel before accepting reports.
 
 A report should include, where available:
 
