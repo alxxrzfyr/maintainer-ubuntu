@@ -2,6 +2,7 @@
 resolver = "2"
 members = [
   "crates/maintainer-core",
+  "crates/maintainer-app",
   "crates/maintainer-helper",
 ]
 
