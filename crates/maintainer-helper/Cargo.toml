@@ -1,0 +1,21 @@
+[package]
+name = "maintainer-helper"
+version = "1.0.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "maintainer-helper"
+path = "src/main.rs"
+
+[dependencies]
+maintainer-core = { path = "../maintainer-core" }
+serde = { workspace = true }
+thiserror = { workspace = true }
+zbus = { workspace = true }
+libc.workspace = true
+tokio = { workspace = true, features = ["rt", "time", "sync", "macros", "signal"] }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt-multi-thread", "time", "sync", "macros"] }
