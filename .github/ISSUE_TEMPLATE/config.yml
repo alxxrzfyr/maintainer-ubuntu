@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/alxxrzfyr/maintainer-ubuntu/security/policy
+    about: Report security vulnerabilities privately. Do not open a public issue.
+  - name: Documentation
+    url: https://github.com/alxxrzfyr/maintainer-ubuntu/blob/main/docs/README.md
+    about: Consult the documentation before opening an issue.
+  - name: Contributor instructions
+    url: https://github.com/alxxrzfyr/maintainer-ubuntu/blob/main/AGENTS.md
+    about: Read the contributor rules before proposing a code change.

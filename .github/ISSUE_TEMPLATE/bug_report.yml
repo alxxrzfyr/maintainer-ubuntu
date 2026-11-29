@@ -1,0 +1,71 @@
+name: Defect report
+description: Report a reproducible defect in Maintainer.
+title: "[Defect]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to report a reproducible defect. Do not report security
+        vulnerabilities here. Follow [SECURITY.md](https://github.com/alxxrzfyr/maintainer-ubuntu/blob/main/SECURITY.md)
+        for private reporting. Redact usernames, hostnames, addresses, serials,
+        and sensitive paths before submitting logs or screenshots.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: State the defect and its impact in one or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide the minimal sequence that reproduces the defect.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Describe the behavior that was expected.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Describe the behavior that was observed.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Distribution and version, Maintainer version, architecture, and desktop session.
+      placeholder: Ubuntu 22.04, Maintainer 1.0.0, amd64, Wayland
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      description: Paste redacted logs or screenshots. Do not include secrets or personal data.
+      render: shell
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+        - label: This report does not describe a security vulnerability.
+          required: true
+        - label: I redacted sensitive information from this report.
+          required: true
