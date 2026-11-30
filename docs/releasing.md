@@ -16,9 +16,12 @@ in PowerShell.
 
 ## Prepare the release commit
 
-Complete the acceptance work recorded in release status, including performance
-measurements and manual system checks. Green CI covers its automated cases.
-Preserve historical failed measurements and record new evidence separately.
+Stable releases normally require completion of the acceptance work recorded in
+release status, including performance measurements and manual system checks.
+For 1.0.0, publication proceeds with the listed performance and desktop checks
+still open; this is not evidence that they passed. Green CI covers automated
+cases only. Preserve historical failed measurements and record new evidence
+separately.
 
 Align these files before the final candidate build:
 

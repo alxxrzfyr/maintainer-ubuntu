@@ -35,9 +35,9 @@ space, review APT updates, and investigate system health.
 
 </div>
 
-Maintainer 1.0.0 is the first release. Download the latest published build from
-[GitHub Releases](https://github.com/alxxrzfyr/maintainer-ubuntu/releases). Until
-it is published, build from source as described under [Development](#development).
+Maintainer 1.0.0 is the first release. Download the latest build from
+[GitHub Releases](https://github.com/alxxrzfyr/maintainer-ubuntu/releases), or
+build from source as described under [Development](#development).
 
 ## Why Maintainer
 

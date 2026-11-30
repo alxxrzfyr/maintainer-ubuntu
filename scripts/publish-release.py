@@ -26,16 +26,12 @@ def api(repository, resource):
 
 
 def release_for_tag(repository, tag):
-    try:
-        return api(repository, f'releases/tags/{tag}')
-    except subprocess.CalledProcessError as error:
-        try:
-            response = json.loads(error.output)
-        except (TypeError, ValueError):
-            raise error from None
-        if response.get('status') == '404' and response.get('message') == 'Not Found':
-            return None
-        raise
+    pages = json.loads(command('gh', 'api', '--paginate', '--slurp',
+                              f'repos/{repository}/releases?per_page=100'))
+    matches = [release for page in pages for release in page
+               if release.get('tag_name') == tag]
+    GATE.require(len(matches) <= 1)
+    return matches[0] if matches else None
 
 
 def tag_commit(repository, tag):

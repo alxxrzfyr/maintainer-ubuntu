@@ -1,14 +1,14 @@
 # Release status
 
-Version 1.0.0 is the first release of Maintainer and is not yet published. The
-automated checks run in CI. Hardware performance measurements and interactive
-desktop checks have not been recorded in this repository, so they are open.
+Version 1.0.0 is the first release of Maintainer. Automated checks run in CI.
+Hardware performance measurements and interactive desktop checks have not been
+recorded in this repository, so they remain open and are not represented as
+passed.
 
-Release preparation targets `v1.0.0` and Debian version `1.0.0-1`. All three
-Cargo packages use `1.0.0`. Package metadata stays unreleased and development
-until the acceptance decision is supported. The [changelog](../CHANGELOG.md),
-[draft release notes](releases/1.0.0.md), and [release guide](releasing.md)
-prepare publication without claiming that acceptance has passed.
+The initial release is `v1.0.0` with Debian version `1.0.0-1`. All three Cargo
+packages use `1.0.0`. The [changelog](../CHANGELOG.md), [release notes](releases/1.0.0.md),
+and [release guide](releasing.md) describe the initial publication and its open
+acceptance scope.
 
 ## Current scope
 
