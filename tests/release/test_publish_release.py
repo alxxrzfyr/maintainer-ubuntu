@@ -91,16 +91,18 @@ class ReleasePublishing(unittest.TestCase):
                     PUBLISH.publish('owner/repo', 'v1.0.0', self.files, self.notes)
                 self.assertNotIn('--draft=false', repr(command.call_args_list))
 
-    def test_only_a_real_404_is_treated_as_a_missing_release(self):
-        for status in ('404', '403'):
-            error = subprocess.CalledProcessError(1, ['gh'], output=json.dumps(
-                {'status': status, 'message': 'Not Found'}))
-            with patch.object(PUBLISH, 'api', side_effect=error):
-                if status == '404':
-                    self.assertIsNone(PUBLISH.release_for_tag('owner/repo', 'v1.0.0'))
-                else:
-                    with self.assertRaises(subprocess.CalledProcessError):
-                        PUBLISH.release_for_tag('owner/repo', 'v1.0.0')
+    def test_release_lookup_finds_drafts_and_handles_no_existing_release(self):
+        draft = self.release(True, [])
+        with patch.object(PUBLISH, 'command', return_value=json.dumps([[draft]])):
+            self.assertEqual(PUBLISH.release_for_tag('owner/repo', 'v1.0.0'), draft)
+        with patch.object(PUBLISH, 'command', return_value=json.dumps([[]])):
+            self.assertIsNone(PUBLISH.release_for_tag('owner/repo', 'v1.0.0'))
+
+    def test_release_lookup_propagates_api_errors(self):
+        error = subprocess.CalledProcessError(1, ['gh', 'api'], stderr='permission denied')
+        with patch.object(PUBLISH, 'command', side_effect=error):
+            with self.assertRaises(subprocess.CalledProcessError):
+                PUBLISH.release_for_tag('owner/repo', 'v1.0.0')
 
     def test_existing_tags_support_annotated_and_lightweight_refs(self):
         commit = {'object': {'type': 'commit', 'sha': 'a' * 40}}
