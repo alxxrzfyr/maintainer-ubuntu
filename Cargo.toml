@@ -12,10 +12,10 @@ rust-version = "1.89"
 license = "MIT"
 
 [workspace.dependencies]
-blake3 = "=1.8.8"
+blake3 = "=1.8.9"
 iced = { version = "=0.13.1", default-features = false, features = ["wgpu", "tiny-skia", "canvas", "tokio", "svg", "auto-detect-theme"] }
 libc = "=0.2.191"
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.230", features = ["derive"] }
 thiserror = "=2.0.21"
 tokio = { version = "=1.54.1", features = ["rt-multi-thread", "time", "sync", "macros"] }
 zbus = "=4.4.0"
